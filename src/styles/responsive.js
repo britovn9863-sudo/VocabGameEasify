@@ -28,6 +28,10 @@ export class Responsive {
 
   setEvents() {
     if (this.mediaQuery.matches) {
+    console.log(
+      "Instância Home:",
+      HomeScreenComponentsResponsive.instance
+    );
       HomeScreenComponentsResponsive.getInstance().changeComponentsStylesAndPositions();
       CategoriesScreenComponentsResponsive.getInstance().changeComponentsStyles();
     }

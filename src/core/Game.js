@@ -38,7 +38,8 @@ export class Game {
       this._displayInitialScreen();
       console.log("Aplicação iniciada com sucesso!")
     } catch (error) {
-      handleInitializationError()
+      console.error(error);
+      throw error; 
     }
   }
 

@@ -23,22 +23,19 @@ export class HomeScreen extends Screen {
    * como o título e os botões.
    */
   _createComponents() {
-    // Cria o título e os botões da tela inicial.
+    console.log("Criando HomeScreen");
+
     this.title = new HomeComponents.Title();
     this.startButton = new HomeComponents.StartButton();
     this.chooseButton = new HomeComponents.ChooseButton();
     this.reviewButton = new HomeComponents.ReviewButton();
 
-    // Adiciona todos os componentes à tela de uma só vez.
     this.addChild(this.title, this.startButton, this.chooseButton, this.reviewButton);
   }
 
-  /**
-   * @private
-   * Configura a responsividade dos componentes para se adaptarem
-   * a diferentes tamanhos de tela.
-   */
   _setResponsive() {
+    console.log("Configurando Responsive Home");
+
     this.componentsResponsive = HomeScreenComponentsResponsive.getInstance({
       title: this.title,
       startButton: this.startButton,
